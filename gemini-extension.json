@@ -1,0 +1,10 @@
+{
+  "name": "atmita",
+  "version": "1.0.0",
+  "description": "Your Atmita AI agent inside Gemini CLI: use its tools, Library and connected apps, or hand it work.",
+  "mcpServers": {
+    "atmita": {
+      "httpUrl": "https://mcp.atmita.com/mcp"
+    }
+  }
+}
