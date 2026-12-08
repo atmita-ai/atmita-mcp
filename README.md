@@ -23,6 +23,7 @@ Auth is OAuth 2.1 (dynamic client registration + PKCE) — paste the URL, sign i
 - **Claude Code** — `claude mcp add --transport http -s user atmita https://mcp.atmita.com/mcp`, then `/mcp` → authenticate.
 - **ChatGPT** — Settings → Apps → Advanced → Developer mode → add connector with the URL.
 - **Cursor** — [Add to Cursor](https://cursor.com/en/install-mcp?name=atmita&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuYXRtaXRhLmNvbS9tY3AifQ%3D%3D), or add `{"atmita": {"url": "https://mcp.atmita.com/mcp"}}` to `mcp.json`.
+- **Gemini CLI** — `gemini extensions install https://github.com/atmita-ai/atmita-mcp`, then `/mcp auth atmita`.
 - **Zapier** — add "MCP Client by Zapier" to a Zap, paste the URL, mark it as requiring OAuth.
 
 ## Spec
