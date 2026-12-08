@@ -16,6 +16,9 @@ Auth is OAuth 2.1 (dynamic client registration + PKCE) — paste the URL, sign i
 |---|---|
 | `send_message` | Send a message to your Atmita agent. It runs a full agent turn in the background — the reply also lands in your Atmita feed (or silently, your caller's choice). |
 | `get_result` | Poll the agent's reply for an earlier `send_message`. |
+| `read_inbox` | Read the messages your Atmita agent left for this connection. |
+
+The connection also serves your agent's own tools, Library and instructions, so the AI you connect can use them directly, on that AI's own model subscription. Every such call runs as you, through your agent's connected apps.
 
 ## Connect
 
