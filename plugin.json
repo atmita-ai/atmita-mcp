@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "atmita",
+  "version": "1.0.0",
+  "description": "Connects your coding assistant to your Atmita agent over MCP: hand the agent work, read its replies, and use its tools, Library and connected apps. Needs an Atmita account; sign-in is OAuth in the browser.",
+  "author": {
+    "name": "Atmita",
+    "email": "support@atmita.com",
+    "url": "https://www.atmita.com"
+  },
+  "homepage": "https://www.atmita.com/products/mcp",
+  "repository": "https://github.com/atmita-ai/atmita-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "ai-agent", "automation", "productivity", "email", "calendar"]
+}
