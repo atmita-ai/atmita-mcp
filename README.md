@@ -14,7 +14,7 @@ Auth is OAuth 2.1 (dynamic client registration + PKCE) — paste the URL, sign i
 
 | Tool | What it does |
 |---|---|
-| `send_message` | Send a message to your Atmita agent. It runs a full agent turn in the background — the reply also lands in your Atmita feed (or silently, your caller's choice). |
+| `send_message` | Send a message to your Atmita agent. It runs a full agent turn in the background — the reply is also left for you on the Tasks page in Atmita (or filed silently, your caller's choice). |
 | `get_result` | Poll the agent's reply for an earlier `send_message`. |
 | `read_inbox` | Read the messages your Atmita agent left for this connection. |
 
