@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "atmita",
+  "displayName": "Atmita",
+  "version": "1.0.0",
+  "description": "Hand work to your Atmita agent, read its replies, and use its tools, Library and connected apps. Needs an Atmita account, free to start.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Ask my Atmita agent what it can do for me",
+    "Have my Atmita agent find 20 coffee shops in Austin with their websites",
+    "Ask my Atmita agent what is on my calendar this week"
+  ],
+  "author": {
+    "name": "Atmita",
+    "email": "support@atmita.com",
+    "url": "https://www.atmita.com"
+  },
+  "homepage": "https://www.atmita.com/products/mcp",
+  "repository": "https://github.com/atmita-ai/atmita-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "mcp-server", "ai-agent", "automation", "productivity", "email", "calendar"]
+}
